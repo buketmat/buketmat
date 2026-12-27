@@ -9,7 +9,7 @@ I build agentic AI workflows that do real work: research, writing, publishing. C
 Type a company name, get a sourced one-page brief in about 20 seconds: the numbers, competitors, news and red flags, with PDF and Word downloads. No API keys.
 
 ```
-/company-research:brief Revolut
+/research:brief Revolut
 ```
 
 Deep dive version coming soon.
